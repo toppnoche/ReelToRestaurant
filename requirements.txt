@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+yt-dlp
+instaloader
+google-genai
+openai
+rapidfuzz
+python-dotenv
+aiofiles
+jinja2

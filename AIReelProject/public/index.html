@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EazyReel | Your AI Dining Memory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/v2/static/styles.css" />
+</head>
+
+<body>
+  <header class="site-nav">
+    <div class="container nav-row">
+      <div class="logo">eazydiner</div>
+
+      <button class="location-box" type="button" aria-label="Select location">
+        <span class="loc-icon">📍</span>
+        <span class="loc-text">
+          <small>Nagpur</small>
+          <strong>Civil Lines</strong>
+        </span>
+        <span class="loc-caret">▾</span>
+      </button>
+
+      <div class="search-shell">
+        <span class="search-icon">⌕</span>
+        <input type="text" placeholder="Search restaurants, locations or cuisines" />
+      </div>
+
+      <nav class="nav-links">
+        <a href="#">Be Prime!</a>
+        <a href="/" title="Switch to classic dark view">Classic View</a>
+        <button class="login-btn" type="button">Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="promo-wrap">
+      <div class="container">
+        <div class="promo-banner">
+          <button class="slider-arrow left" type="button">‹</button>
+          <div class="promo-copy">
+            <p class="offer-top">Get up to</p>
+            <h1>₹300 OFF</h1>
+            <div class="code-box">USE CODE: <span>EAZYDINER</span></div>
+            <p class="offer-sub">Applicable on your first payment</p>
+          </div>
+          <button class="slider-arrow right" type="button">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container save-bar panel">
+      <form id="saveForm" class="save-form">
+        <input id="reelUrl" type="url" placeholder="Paste Instagram reel URL to extract and save" required />
+        <button type="submit">Extract & Save Reel</button>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="container listing-section">
+      <div class="section-title">
+        <h2>Restaurants Near You</h2>
+        <a href="#">See all</a>
+      </div>
+      <div id="savedList" class="restaurant-grid"></div>
+    </section>
+
+    <section class="container listing-section popular-section">
+      <div class="section-title">
+        <h2>Popular Restaurants</h2>
+        <a href="#">See all</a>
+      </div>
+      <div id="popularList" class="restaurant-grid"></div>
+    </section>
+  </main>
+
+  <script src="/v2/static/app.js?v=2"></script>
+</body>
+
+</html>

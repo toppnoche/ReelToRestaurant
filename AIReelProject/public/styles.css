@@ -1,0 +1,432 @@
+:root {
+  --orange: #f15a22;
+  --orange-2: #ff7a00;
+  --bg: #efefef;
+  --text: #1f1f1f;
+  --muted: #5f6368;
+  --white: #ffffff;
+  --green: #158f2e;
+  --border: #dddddf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: 'Montserrat', sans-serif;
+  color: var(--text);
+}
+
+.container {
+  width: min(1240px, 96vw);
+  margin: 0 auto;
+}
+
+.site-nav {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-row {
+  min-height: 66px;
+  display: grid;
+  grid-template-columns: auto 265px 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--orange);
+  font-size: 24px;
+  line-height: 0.9;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-transform: lowercase;
+}
+
+.location-box {
+  border: 1px solid #cfd0d3;
+  border-radius: 6px;
+  background: #f8f8f8;
+  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.loc-text {
+  text-align: left;
+  line-height: 1.05;
+}
+
+.loc-text small {
+  display: block;
+  color: #8a8f95;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.loc-text strong {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.loc-icon,
+.loc-caret {
+  font-size: 14px;
+}
+
+.search-shell {
+  border: 1px solid #cfd0d3;
+  border-radius: 6px;
+  background: #fff;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 10px;
+}
+
+.search-shell input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+  line-height: 1;
+  font-family: inherit;
+}
+
+.search-icon {
+  color: var(--orange);
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  font-size: 16px;
+}
+
+.nav-links a {
+  color: #2d2d2d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:first-child {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.login-btn {
+  border: none;
+  background: linear-gradient(180deg, #ff8d2c, #ff7300);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.promo-wrap {
+  margin-top: 14px;
+}
+
+.promo-banner {
+  position: relative;
+  border-radius: 0;
+  min-height: 250px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 26px 58px;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.8) 20%, rgba(0, 0, 0, 0.2) 66%),
+    url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1500&q=80') center/cover;
+}
+
+.promo-copy {
+  color: #fff;
+}
+
+.offer-top {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 600;
+  color: #ff6931;
+}
+
+.promo-copy h1 {
+  margin: 2px 0 10px;
+  color: #ff4f1f;
+  font-size: 82px;
+  line-height: 0.95;
+  font-weight: 800;
+}
+
+.code-box {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.42);
+  padding: 8px 12px;
+  border-radius: 2px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.code-box span {
+  color: #fff;
+  background: #ff4f1f;
+  padding: 4px 10px;
+  margin-left: 8px;
+  font-weight: 800;
+}
+
+.offer-sub {
+  margin: 12px 0 0;
+  font-size: 18px;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.slider-arrow.left {
+  left: 10px;
+}
+
+.slider-arrow.right {
+  right: 10px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.save-bar {
+  margin-top: 14px;
+  padding: 14px;
+}
+
+.save-form {
+  display: flex;
+  gap: 10px;
+}
+
+.save-form input {
+  flex: 1;
+  border: 1px solid #d6d7d9;
+  border-radius: 6px;
+  padding: 12px;
+  font: inherit;
+}
+
+.save-form button {
+  border: none;
+  border-radius: 6px;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.message {
+  min-height: 20px;
+  margin: 10px 0 0;
+  color: #14692a;
+  font-weight: 600;
+}
+
+.listing-section {
+  margin-top: 18px;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.section-title a {
+  color: #1e9ed8;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+.restaurant-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.restaurant-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.image-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 188px;
+}
+
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.deal-chip {
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  background: linear-gradient(90deg, #ff6f2d, #2a0d08);
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: 700;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.restaurant-meta {
+  padding: 10px 2px 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.restaurant-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.rating {
+  background: var(--green);
+  color: #fff;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.card-actions {
+  margin-top: 8px;
+}
+
+.delete-btn {
+  border: 1px solid #f2c5b1;
+  background: #fff4ef;
+  color: #b93d0d;
+  border-radius: 6px;
+  font-size: 13px;
+  padding: 5px 9px;
+  cursor: pointer;
+}
+
+.empty {
+  background: #fff;
+  border: 1px dashed #ced1d3;
+  border-radius: 8px;
+  padding: 12px;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 1280px) {
+  .logo {
+    font-size: 22px;
+  }
+
+  .nav-row {
+    grid-template-columns: auto 210px 1fr;
+    gap: 10px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .loc-text strong {
+    font-size: 16px;
+  }
+
+  .search-shell input {
+    font-size: 15px;
+  }
+
+  .section-title h2,
+  .section-title a {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-row {
+    grid-template-columns: 1fr;
+    padding: 12px 0;
+  }
+
+  .location-box,
+  .search-shell {
+    width: 100%;
+  }
+
+  .promo-banner {
+    min-height: 210px;
+    padding: 20px 42px;
+  }
+
+  .promo-copy h1 {
+    font-size: 50px;
+  }
+
+  .code-box {
+    font-size: 14px;
+  }
+
+  .offer-sub,
+  .offer-top {
+    font-size: 14px;
+  }
+
+  .save-form {
+    flex-direction: column;
+  }
+
+  .restaurant-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title h2,
+  .section-title a {
+    font-size: 24px;
+  }
+}

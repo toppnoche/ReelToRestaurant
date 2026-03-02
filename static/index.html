@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EazyDiner — Share Reel</title>
+    <meta name="description" content="Share Instagram reels and discover restaurants & dishes with EazyDiner">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css?v=6">
+</head>
+
+<body>
+    <!-- ── Header ─────────────────────────────────────────────── -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <svg class="logo-svg" viewBox="0 0 24 24" fill="none" stroke="url(#reel-grad)" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="reel-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#E87A4A" />
+                            <stop offset="50%" stop-color="#dd2a7b" />
+                            <stop offset="100%" stop-color="#8134af" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="2" y="2" width="20" height="20" rx="6" ry="6"></rect>
+                    <polygon points="10 8 16 12 10 16 10 8" fill="url(#reel-grad)"></polygon>
+                </svg>
+                <h1>EazyDiner <span class="logo-accent">ShareReel</span></h1>
+            </div>
+            <p class="tagline">Save restaurants & dishes from Instagram Reels</p>
+            <a href="/v2" class="ui-toggle-link">Try New UI →</a>
+        </div>
+    </header>
+
+    <!-- ── Hero / Submit Section ───────────────────────────────── -->
+    <main class="container">
+        <section class="hero-card" id="submitSection">
+            <div class="hero-glow"></div>
+            <h2>📎 Share a Reel</h2>
+            <p class="hero-desc">Paste an Instagram reel link — we'll extract the restaurant and dishes for you.</p>
+            <form id="reelForm" class="reel-form">
+                <div class="input-group">
+                    <input type="url" id="reelUrl" placeholder="https://www.instagram.com/reel/..." required
+                        autocomplete="off">
+                    <button type="submit" id="submitBtn">
+                        <span class="btn-text">Extract</span>
+                        <span class="btn-loader" hidden>
+                            <span class="spinner"></span> Processing…
+                        </span>
+                    </button>
+                </div>
+            </form>
+            <!-- Result card (shown after extraction) -->
+            <div id="resultCard" class="result-card" hidden>
+                <div class="result-header">
+                    <span class="result-badge">✅ Extracted & Saved</span>
+                </div>
+                <div class="result-body">
+                    <h3 id="resultRestaurant"></h3>
+                    <p id="resultCity" class="result-city"></p>
+                    <p id="resultAddress" class="result-address"></p>
+                    <div id="resultDishes" class="dishes-row"></div>
+                    <p id="resultMeta" class="result-meta"></p>
+                </div>
+            </div>
+            <!-- Error state -->
+            <div id="errorCard" class="error-card" hidden>
+                <p id="errorMsg"></p>
+            </div>
+        </section>
+
+        <!-- ── Popular Section ─────────────────────────────────── -->
+        <section class="popular-section" id="popularSection" hidden>
+            <div class="popular-header">
+                <h2>🔥 Popular Restaurants</h2>
+            </div>
+            <div id="popularGrid" class="popular-grid"></div>
+        </section>
+
+        <!-- ── Saved Section ──────────────────────────────────── -->
+        <section class="saved-section">
+            <div class="saved-header">
+                <h2>🔖 Saved Section</h2>
+                <button id="refreshBtn" class="refresh-btn" title="Refresh">↻</button>
+            </div>
+            <div id="savedGrid" class="saved-grid">
+                <p class="empty-state" id="emptyState">No saved reels yet. Share one above!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Removed Footer -->
+
+    <script src="/static/app.js?v=6"></script>
+</body>
+
+</html>
